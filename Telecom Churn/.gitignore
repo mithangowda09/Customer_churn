@@ -1,0 +1,13 @@
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local data and generated prediction files
+temp_*.csv
+saved_models/training_data.csv
+*.xlsx
+
+# Streamlit local secrets
+.streamlit/secrets.toml
